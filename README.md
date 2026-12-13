@@ -9,8 +9,8 @@ Delhi and jaipur
 
 # Models trained
 
-Linear Regression
-Polynomial Regression
-Ridge Regression
-Lasso Regression
-Elastic Net
+- Linear Regression
+- Polynomial Regression
+- Ridge Regression
+- Lasso Regression
+- Elastic Net
