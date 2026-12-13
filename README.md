@@ -6,3 +6,11 @@ NITI Aayog
 Open-meteo
 
 Delhi and jaipur
+
+# Models trained
+
+Linear Regression
+Polynomial Regression
+Ridge Regression
+Lasso Regression
+Elastic Net
