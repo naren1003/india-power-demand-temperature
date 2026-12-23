@@ -14,3 +14,4 @@ Delhi and jaipur
 - Ridge Regression
 - Lasso Regression
 - Elastic Net
+- Random Forest using temperature, humidity, hour, month, day of week, and year
